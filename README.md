@@ -14,3 +14,10 @@ This is where I share how to build dependable software. Each post is a Markdown 
 Questions and ideas about a post are welcome in
 [Discussions](https://github.com/setialabs/community/discussions). Everyone taking part is expected to
 follow the [code of conduct](https://github.com/setialabs/.github/blob/main/CODE_OF_CONDUCT.md).
+
+## License
+
+The posts, including text and images, are licensed under
+[Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0): they can be shared and adapted
+with credit to Don Setiawan and a link back to the original post. Code samples in the posts are
+licensed under the [MIT license](LICENSE-CODE), so they can be copied into other projects freely.
