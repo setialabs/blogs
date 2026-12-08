@@ -9,6 +9,9 @@
 This is where I share how to build dependable software. Each post is a Markdown file in
 [`posts/`](posts/), so it can be read here, linked to and followed over time.
 
+The same posts are published on Substack at
+[setialabs.substack.com](https://setialabs.substack.com/), for anyone who would rather read them by email.
+
 ## Join the conversation
 
 Questions and ideas about a post are welcome in
