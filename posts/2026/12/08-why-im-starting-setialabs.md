@@ -1,6 +1,7 @@
 ---
 title: "Why I'm starting SetiaLabs"
 subtitle: "A place to share how to build dependable software and what I'm learning along the way."
+tags: [announcements, research software engineering, AI, engineer dads]
 paid: false
 ---
 Over my career I've been part of many technical discussions across different organizations, and I never had a place to point people for a fuller account of the lessons and ideas that came up, so I'm starting a blog. It's called SetiaLabs, and it is where I share how to build dependable software, both what I've learned from ten years in research software engineering and what I'm learning now that AI has me exploring avenues I've never tried before.
